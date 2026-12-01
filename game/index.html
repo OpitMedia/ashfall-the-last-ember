@@ -616,7 +616,6 @@ function stageShots(){
     G.built.push({x:MAP/2-2,y:MAP/2-3,t:0}); G.hp=84; G.hunger=64; G.day=2; G.kills=2; G.gathered=19; G.crafted=3;
     G.wolves.push({x:MAP/2+4,y:MAP/2+1,hp:3,max:4,stun:0,kx:0,ky:0,anim:.5,howl:4}); }
   for(let i=0;i<260;i++) update(1/30); // settle particles/wolves realistically
-  for(let i=0;i<200;i++) if(G.fires[0]&&G.fires[0].lit) break, update(1/30);
 }
 
 /* ---------- main loop ---------- */
